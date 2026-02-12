@@ -5,10 +5,10 @@
     "description": "I'm excited to be working with a local furniture store on a custom 3D furniture visualizer that allows users to upload their own furniture images and see how they would look in their home.",
     "technologies": ["Vite", "React", "TypeScript", "Three.js", "AI", "CSS Modules", "Supabase", "Netlify"],
     "category": "Freelance / Independent",
-    "year": "2025",
-    "status": "Work Signed!",
+    "year": "2026",
+    "status": "Almost Complete!",
     "github": "",
-    "image": ""
+    "image": "/images/project-screens/kerf-wall-visualizer-2026.webp"
   },
   {
     "id": "2",
