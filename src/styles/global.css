@@ -218,6 +218,29 @@ body.orange-theme {
   animation: wave-hand 1s ease-in-out infinite;
 }
 
+/* Saw / woodworking hover */
+@keyframes saw-wiggle {
+  0%, 50%, 100% {
+    transform: translate(0, 0);
+  }
+  25% {
+    transform: translate(-2px, 2px);
+  }
+  75% {
+    transform: translate(2px, -2px);
+  }
+}
+
+.saw-emoji {
+  display: inline-block;
+  transform-origin: 50% 80%;
+  transition: transform 0.1s ease;
+}
+
+.saw:hover .saw-emoji {
+  animation: saw-wiggle 0.4s ease-in-out infinite;
+}
+
 /* Expanding underline animation for text links */
 a:not(.btn):not(.button):not([class*="bg-"]):not([class*="border-"]):not(.nav-active) {
   position: relative;

@@ -13,10 +13,11 @@ const Navigation = ({ currentPath = '/' }: NavigationProps) => {
 
   const navItems = [
     { href: '/', label: 'Home' },
-    { href: '/about', label: 'About' },
     { href: '/projects', label: 'Projects' },
+    { href: '/about', label: 'About' },
     { href: '/contact', label: 'Contact' },
     { href: 'https://github.com/chapeljuice', label: 'GitHub', external: true },
+    { href: 'https://www.etsy.com/shop/walnutandweb', label: 'Woodworking', external: true },
   ];
   
 
