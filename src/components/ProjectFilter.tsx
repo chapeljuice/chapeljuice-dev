@@ -35,13 +35,15 @@ const ProjectFilter = ({ projects }: ProjectFilterProps) => {
     setSelectedProject(null);
   };
 
+  const sortedProjects = [...projects].sort((a, b) => Number(b.id) - Number(a.id));
+
   // Get unique categories
-  const categories = ['All', ...Array.from(new Set(projects.map(project => project.category)))];
+  const categories = ['All', ...Array.from(new Set(sortedProjects.map(project => project.category)))];
 
   // Count visible projects for display
   const visibleProjects = activeFilter === 'All' 
-    ? projects 
-    : projects.filter(project => project.category === activeFilter);
+    ? sortedProjects 
+    : sortedProjects.filter(project => project.category === activeFilter);
 
   return (
     <div>
@@ -72,7 +74,7 @@ const ProjectFilter = ({ projects }: ProjectFilterProps) => {
 
       {/* Projects Grid - All projects stay in DOM, filtered with CSS */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-        {projects.map((project) => {
+        {sortedProjects.map((project) => {
           const isVisible = activeFilter === 'All' || project.category === activeFilter;
           return (
             <div 
