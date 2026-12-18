@@ -1,0 +1,13 @@
+<script>
+  import { initTemporaryFeatures } from './runner';
+
+  const start = () => {
+    initTemporaryFeatures(window.location.pathname);
+  };
+
+  if (typeof window.requestIdleCallback === 'function') {
+    window.requestIdleCallback(start, { timeout: 1500 });
+  } else {
+    globalThis.setTimeout(start, 1);
+  }
+</script>

@@ -28,6 +28,11 @@ const {
 } = Astro.props;
 
 import '../styles/global.css';
+import TemporaryFeatures from '../features/temporary/TemporaryFeatures.astro';
+import { TEMPORARY_FEATURES } from '../features/temporary/config';
+import { hasConfiguredFeaturesForPath } from '../features/temporary/schedule';
+
+const hasTemporaryFeatures = hasConfiguredFeaturesForPath(TEMPORARY_FEATURES, Astro.url.pathname);
 
 // Generate structured data
 const structuredData = {
@@ -147,5 +152,6 @@ const structuredData = {
     </head>
   <body class="bg-gray-50 text-gray-900 antialiased">
     <slot />
+    {hasTemporaryFeatures && <TemporaryFeatures />}
   </body>
 </html> 
